@@ -1,1 +1,1 @@
-[created New private user](https://msdn.microsoft.com/en-us/library/dn749804.aspx)
+[Created New^ private user](https://msdn.microsoft.com/en-us/library/dn749804.aspx)
